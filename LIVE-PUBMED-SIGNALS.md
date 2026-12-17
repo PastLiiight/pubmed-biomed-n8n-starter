@@ -2,7 +2,7 @@
 
 Automatically refreshed daily at **08:35 UTC** directly from official **NCBI PubMed E-utilities** (`esearch.fcgi` + `efetch.fcgi` XML) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2026-12-17T17:19:33Z`
+- **Last Refreshed (UTC)**: `2026-12-17T17:20:47Z`
 - **Matching Upstream Articles (Last 30d)**: `23255`
 - **Snapshot Coverage**: `30` high-signal articles
 - **High Priority**: `7` | **Linked NCT Trials**: `2` | **Grant-Funded**: `6` | **Corresponding Emails**: `15` | **Drug/Target Tagged**: `22`
