@@ -1,0 +1,192 @@
+{
+  "name": "Past Light — PubMed Clinical Trials, Drugs & Grants Daily Alert",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 10,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      },
+      "id": "pl-pubmed-schedule",
+      "name": "Daily PubMed Signal Check",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zhengheee~pubmed-biomed-diff/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_API_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"query\": \"(oncology OR immunotherapy OR gene therapy OR clinical trial) AND hasabstract[text]\",\n  \"publicationTypes\": [],\n  \"daysBack\": 30,\n  \"sortBy\": \"relevance\",\n  \"onlyWithEmailOrGrants\": false,\n  \"maxItems\": 30\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "pl-pubmed-apify",
+      "name": "Run Apify PubMed Biomed Diff",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "priority-is-high",
+              "leftValue": "={{ $json.priority }}",
+              "rightValue": "HIGH",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "pl-pubmed-if",
+      "name": "High Priority Biomedical Paper?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        740,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const r = $json;\nconst flags = Array.isArray(r.signal_flags) ? r.signal_flags.join(', ') : '';\nconst ncts = Array.isArray(r.clinical_trial_nct_ids) && r.clinical_trial_nct_ids.length ? r.clinical_trial_nct_ids.join(', ') : 'none';\nconst grants = Array.isArray(r.grant_ids) && r.grant_ids.length ? r.grant_ids.slice(0, 4).join(', ') : 'none';\nconst drugs = Array.isArray(r.chemicals_substances) && r.chemicals_substances.length ? r.chemicals_substances.slice(0, 4).join(', ') : 'n/a';\nconst lines = [\n  `[PUBMED | ${r.priority || 'HIGH'}] ${r.title || r.pmid}`,\n  `PMID: ${r.pmid || ''} | Journal: ${r.journal_iso || r.journal_title || 'n/a'} | Date: ${r.pub_date || 'n/a'}`,\n  `NCT Trials: ${ncts} | Grants: ${grants}`,\n  `Drugs / Targets: ${drugs}`,\n  `Corresponding: ${r.corresponding_author || 'n/a'} <${r.corresponding_email || 'n/a'}>`,\n  `Signals: ${flags || 'HIGH'}`,\n  `SHA-256: ${r.snapshot_sha256 || ''}`,\n  `PubMed URL: ${r.pubmed_url || ''}${r.doi_url ? ` | DOI: ${r.doi_url}` : ''}`\n];\nreturn {\n  json: {\n    pmid: r.pmid,\n    doi: r.doi,\n    priority: r.priority,\n    signal_flags: r.signal_flags || [],\n    title: r.title,\n    journal_iso: r.journal_iso,\n    pub_date: r.pub_date,\n    clinical_trial_nct_ids: r.clinical_trial_nct_ids || [],\n    grant_ids: r.grant_ids || [],\n    chemicals_substances: r.chemicals_substances || [],\n    corresponding_author: r.corresponding_author,\n    corresponding_email: r.corresponding_email,\n    snapshot_sha256: r.snapshot_sha256,\n    pubmed_url: r.pubmed_url,\n    doi_url: r.doi_url,\n    alert_text: lines.join('\\n')\n  }\n};"
+      },
+      "id": "pl-pubmed-format",
+      "name": "Format PubMed Signal Alert",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        980,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.ALERT_WEBHOOK_URL }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: $json.alert_text, pmid: $json.pmid, doi: $json.doi, priority: $json.priority, signal_flags: $json.signal_flags, title: $json.title, journal_iso: $json.journal_iso, pub_date: $json.pub_date, clinical_trial_nct_ids: $json.clinical_trial_nct_ids, grant_ids: $json.grant_ids, chemicals_substances: $json.chemicals_substances, corresponding_author: $json.corresponding_author, corresponding_email: $json.corresponding_email, snapshot_sha256: $json.snapshot_sha256, pubmed_url: $json.pubmed_url, doi_url: $json.doi_url }) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "pl-pubmed-webhook",
+      "name": "Push Slack / Webhook Alert",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1220,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "Daily PubMed Signal Check": {
+      "main": [
+        [
+          {
+            "node": "Run Apify PubMed Biomed Diff",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Apify PubMed Biomed Diff": {
+      "main": [
+        [
+          {
+            "node": "High Priority Biomedical Paper?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "High Priority Biomedical Paper?": {
+      "main": [
+        [
+          {
+            "node": "Format PubMed Signal Alert",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Format PubMed Signal Alert": {
+      "main": [
+        [
+          {
+            "node": "Push Slack / Webhook Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "1",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}
