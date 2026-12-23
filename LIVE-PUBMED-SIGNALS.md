@@ -2,10 +2,10 @@
 
 Automatically refreshed daily at **08:35 UTC** directly from official **NCBI PubMed E-utilities** (`esearch.fcgi` + `efetch.fcgi` XML) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2026-12-22T08:38:37Z`
-- **Matching Upstream Articles (Last 30d)**: `23542`
+- **Last Refreshed (UTC)**: `2026-12-23T08:38:40Z`
+- **Matching Upstream Articles (Last 30d)**: `24037`
 - **Snapshot Coverage**: `30` high-signal articles
-- **High Priority**: `7` | **Linked NCT Trials**: `2` | **Grant-Funded**: `7` | **Corresponding Emails**: `16` | **Drug/Target Tagged**: `22`
+- **High Priority**: `7` | **Linked NCT Trials**: `2` | **Grant-Funded**: `7` | **Corresponding Emails**: `17` | **Drug/Target Tagged**: `23`
 
 > Need custom therapeutic-area queries, scheduled cloud runs, MCP tool calls, or automated Slack/CRM biotech lead routing? Run the hosted Apify Actor: **[https://apify.com/zhengheee/pubmed-biomed-diff](https://apify.com/zhengheee/pubmed-biomed-diff)**
 
@@ -24,6 +24,7 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `MEDIUM` | [42684258](https://pubmed.ncbi.nlm.nih.gov/42684258/) — COVID-19 Vaccine Effectiveness and Safety for the 2026-202 | JAMA | `2026-12-01` | `n/a` | `n/a` | COVID-19 Vaccines | `n/a` | `3b838ac1a921` |
 | `MEDIUM` | [42684247](https://pubmed.ncbi.nlm.nih.gov/42684247/) — RSV Immunization Effectiveness and Safety for the 2026-202 | JAMA | `2026-12-01` | `n/a` | `n/a` | Respiratory Syncytial Virus  | `n/a` | `9bc4015f4ffe` |
 | `MEDIUM` | [42350096](https://pubmed.ncbi.nlm.nih.gov/42350096/) — Targeting NEK9 synergises with immunotherapy in hepatocell | Gut | `2026-12-01` | `n/a` | `n/a` | NIMA-Related Kinases, NEK9 p | `anyanxin@xiyi.edu.cn` | `ab4e0e8fbe25` |
+| `MEDIUM` | [43051155](https://pubmed.ncbi.nlm.nih.gov/43051155/) — ID3 endowment and TGFBR2 deletion enhance iPSC-derived CAR | Cell Stem Cell | `2026-11-18` | `n/a` | `n/a` | Receptor, Transforming Growt | `gaomy@suda.edu.cn` | `56ea4f8e171c` |
 | `MEDIUM` | [42982037](https://pubmed.ncbi.nlm.nih.gov/42982037/) — Tumor-to-dendritic cell reprogramming induces immunogenic  | Immunity | `2026-11-04` | `n/a` | `n/a` | n/a | `filipe.pereira@med.lu.se` | `531847b7f404` |
 | `MEDIUM` | [42971806](https://pubmed.ncbi.nlm.nih.gov/42971806/) — Engineered nanobiotechnology for cancer immunotherapy. | Sci Bull (Beijing) | `2026-10-27` | `n/a` | `n/a` | n/a | `yaliu@scut.edu.cn` | `b5b4f0fea044` |
 | `MEDIUM` | [42875481](https://pubmed.ncbi.nlm.nih.gov/42875481/) — Emerging therapies for knee osteoarthritis. | Nat Rev Rheumatol | `2026-10-14` | `n/a` | `n/a` | n/a | `alice.courties@aphp.fr` | `cd00252f2c7a` |
@@ -40,7 +41,6 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `LOW` | [42566668](https://pubmed.ncbi.nlm.nih.gov/42566668/) — Safety of allergen immunotherapy: real-world evidence. | Curr Opin Allergy Clin I | `2026-08-05` | `n/a` | `n/a` | Allergens | `n/a` | `2dfe683c98d4` |
 | `LOW` | [42324661](https://pubmed.ncbi.nlm.nih.gov/42324661/) — FDA-approved antisense oligonucleotide therapies for duche | RNA Biol | `2026-06-21` | `n/a` | `n/a` | Oligonucleotides, Antisense, | `n/a` | `347ab7abbfd3` |
 | `LOW` | [42309519](https://pubmed.ncbi.nlm.nih.gov/42309519/) — NK cell-based immunotherapy. | Hum Vaccin Immunother | `2026-06-17` | `n/a` | `n/a` | Receptors, Chimeric Antigen | `n/a` | `5c4b09e7726e` |
-| `LOW` | [42113945](https://pubmed.ncbi.nlm.nih.gov/42113945/) — Microbiota and head and neck cancers: Mechanistic insights | Virulence | `2026-05-11` | `n/a` | `n/a` | n/a | `n/a` | `0ccf35c5202c` |
 | `LOW` | [41919975](https://pubmed.ncbi.nlm.nih.gov/41919975/) — Treatment advances for Duchenne muscular dystrophy. | Curr Opin Pediatr | `2026-02-25` | `n/a` | `n/a` | Glucocorticoids, Oligonucleo | `n/a` | `5d0c026dacc5` |
 | `LOW` | [41542910](https://pubmed.ncbi.nlm.nih.gov/41542910/) — The making of multispecific immunoglobulins - a clinical p | MAbs | `2026-01-15` | `n/a` | `n/a` | Antibodies, Bispecific, Immu | `n/a` | `bf3b2004cf78` |
 
