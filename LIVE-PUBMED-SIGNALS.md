@@ -2,10 +2,10 @@
 
 Automatically refreshed daily at **08:35 UTC** directly from official **NCBI PubMed E-utilities** (`esearch.fcgi` + `efetch.fcgi` XML) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2026-12-23T08:38:40Z`
-- **Matching Upstream Articles (Last 30d)**: `24037`
+- **Last Refreshed (UTC)**: `2026-12-24T08:38:17Z`
+- **Matching Upstream Articles (Last 30d)**: `24014`
 - **Snapshot Coverage**: `30` high-signal articles
-- **High Priority**: `7` | **Linked NCT Trials**: `2` | **Grant-Funded**: `7` | **Corresponding Emails**: `17` | **Drug/Target Tagged**: `23`
+- **High Priority**: `7` | **Linked NCT Trials**: `2` | **Grant-Funded**: `7` | **Corresponding Emails**: `16` | **Drug/Target Tagged**: `22`
 
 > Need custom therapeutic-area queries, scheduled cloud runs, MCP tool calls, or automated Slack/CRM biotech lead routing? Run the hosted Apify Actor: **[https://apify.com/zhengheee/pubmed-biomed-diff](https://apify.com/zhengheee/pubmed-biomed-diff)**
 
@@ -24,7 +24,6 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `MEDIUM` | [42684258](https://pubmed.ncbi.nlm.nih.gov/42684258/) — COVID-19 Vaccine Effectiveness and Safety for the 2026-202 | JAMA | `2026-12-01` | `n/a` | `n/a` | COVID-19 Vaccines | `n/a` | `3b838ac1a921` |
 | `MEDIUM` | [42684247](https://pubmed.ncbi.nlm.nih.gov/42684247/) — RSV Immunization Effectiveness and Safety for the 2026-202 | JAMA | `2026-12-01` | `n/a` | `n/a` | Respiratory Syncytial Virus  | `n/a` | `9bc4015f4ffe` |
 | `MEDIUM` | [42350096](https://pubmed.ncbi.nlm.nih.gov/42350096/) — Targeting NEK9 synergises with immunotherapy in hepatocell | Gut | `2026-12-01` | `n/a` | `n/a` | NIMA-Related Kinases, NEK9 p | `anyanxin@xiyi.edu.cn` | `ab4e0e8fbe25` |
-| `MEDIUM` | [43051155](https://pubmed.ncbi.nlm.nih.gov/43051155/) — ID3 endowment and TGFBR2 deletion enhance iPSC-derived CAR | Cell Stem Cell | `2026-11-18` | `n/a` | `n/a` | Receptor, Transforming Growt | `gaomy@suda.edu.cn` | `56ea4f8e171c` |
 | `MEDIUM` | [42982037](https://pubmed.ncbi.nlm.nih.gov/42982037/) — Tumor-to-dendritic cell reprogramming induces immunogenic  | Immunity | `2026-11-04` | `n/a` | `n/a` | n/a | `filipe.pereira@med.lu.se` | `531847b7f404` |
 | `MEDIUM` | [42971806](https://pubmed.ncbi.nlm.nih.gov/42971806/) — Engineered nanobiotechnology for cancer immunotherapy. | Sci Bull (Beijing) | `2026-10-27` | `n/a` | `n/a` | n/a | `yaliu@scut.edu.cn` | `b5b4f0fea044` |
 | `MEDIUM` | [42875481](https://pubmed.ncbi.nlm.nih.gov/42875481/) — Emerging therapies for knee osteoarthritis. | Nat Rev Rheumatol | `2026-10-14` | `n/a` | `n/a` | n/a | `alice.courties@aphp.fr` | `cd00252f2c7a` |
@@ -36,6 +35,7 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `MEDIUM` | [42309896](https://pubmed.ncbi.nlm.nih.gov/42309896/) — Gene therapy for aging and longevity. | Trends Mol Med | `2026-06-18` | `n/a` | `n/a` | n/a | `michael@oldenlabs.com` | `b395c3197639` |
 | `MEDIUM` | [41784325](https://pubmed.ncbi.nlm.nih.gov/41784325/) — Efficacy and safety of allergen-specific immunotherapy for | Ann Med | `2026-03-05` | `n/a` | `n/a` | Allergens | `n/a` | `dded05f9f962` |
 | `MEDIUM` | [41709681](https://pubmed.ncbi.nlm.nih.gov/41709681/) — Efficacy, safety and cost-effectiveness of CAR-T therapy. | Br J Clin Pharmacol | `2026-02-18` | `n/a` | `060124-0-000` | Receptors, Chimeric Antigen | `n/a` | `587d03d45b67` |
+| `LOW` | [43190507](https://pubmed.ncbi.nlm.nih.gov/43190507/) — Adoptive cell therapy in gynecologic malignancies. | Curr Opin Obstet Gynecol | `2026-12-21` | `n/a` | `n/a` | n/a | `n/a` | `f1ad27d9d872` |
 | `LOW` | [42895289](https://pubmed.ncbi.nlm.nih.gov/42895289/) — Novel therapies for glioblastoma. | Curr Opin Neurol | `2026-10-20` | `n/a` | `n/a` | n/a | `n/a` | `bd0f7715d980` |
 | `LOW` | [42755348](https://pubmed.ncbi.nlm.nih.gov/42755348/) — CRISPR therapy for dyslipidemia. | Curr Opin Lipidol | `2026-09-18` | `n/a` | `n/a` | n/a | `n/a` | `ed52ee32dfad` |
 | `LOW` | [42566668](https://pubmed.ncbi.nlm.nih.gov/42566668/) — Safety of allergen immunotherapy: real-world evidence. | Curr Opin Allergy Clin I | `2026-08-05` | `n/a` | `n/a` | Allergens | `n/a` | `2dfe683c98d4` |
