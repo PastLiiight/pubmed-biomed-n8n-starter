@@ -2,10 +2,10 @@
 
 Automatically refreshed daily at **08:35 UTC** directly from official **NCBI PubMed E-utilities** (`esearch.fcgi` + `efetch.fcgi` XML) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2026-12-24T08:38:17Z`
-- **Matching Upstream Articles (Last 30d)**: `24014`
+- **Last Refreshed (UTC)**: `2026-12-25T08:37:41Z`
+- **Matching Upstream Articles (Last 30d)**: `24212`
 - **Snapshot Coverage**: `30` high-signal articles
-- **High Priority**: `7` | **Linked NCT Trials**: `2` | **Grant-Funded**: `7` | **Corresponding Emails**: `16` | **Drug/Target Tagged**: `22`
+- **High Priority**: `6` | **Linked NCT Trials**: `1` | **Grant-Funded**: `6` | **Corresponding Emails**: `18` | **Drug/Target Tagged**: `22`
 
 > Need custom therapeutic-area queries, scheduled cloud runs, MCP tool calls, or automated Slack/CRM biotech lead routing? Run the hosted Apify Actor: **[https://apify.com/zhengheee/pubmed-biomed-diff](https://apify.com/zhengheee/pubmed-biomed-diff)**
 
@@ -13,7 +13,6 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 
 | Priority | PMID & Title | Journal | Pub Date | NCT IDs | Grant IDs | Drugs / Targets | Corresponding Email | SHA-256 (12) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `HIGH` | [42669065](https://pubmed.ncbi.nlm.nih.gov/42669065/) — Gene Silencer Therapy in Transthyretin Amyloid Cardiomyopa | JAMA | `2026-11-24` | `NCT04136171,NCT04153149` | `n/a` | eplontersen, Oligonucleotide | `n/a` | `4fe233ac630d` |
 | `HIGH` | [43026322](https://pubmed.ncbi.nlm.nih.gov/43026322/) — Rewiring dendritic cell function with CLEC9A and DEC205 CA | Nat Immunol | `2026-11-13` | `n/a` | `92574102,82070170` | Lectins, C-Type, Receptors,  | `zlj@ism.cams.cn` | `da38b8239ca4` |
 | `HIGH` | [42982876](https://pubmed.ncbi.nlm.nih.gov/42982876/) — T-cell immunity in anti-tumor battle. | Cell Mol Immunol | `2026-11-04` | `n/a` | `82330051，82050001，82330051` | Receptors, Antigen, T-Cell | `zhy3331a@shsmu.edu.cn` | `4d2306c35181` |
 | `HIGH` | [42933389](https://pubmed.ncbi.nlm.nih.gov/42933389/) — In vivo genome-editing therapy for Duchenne muscular dystr | Cell | `2026-10-26` | `NCT06594094` | `n/a` | Dystrophin | `alvin@alvinluk.com` | `f4a6eebf8bb3` |
@@ -26,15 +25,16 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `MEDIUM` | [42350096](https://pubmed.ncbi.nlm.nih.gov/42350096/) — Targeting NEK9 synergises with immunotherapy in hepatocell | Gut | `2026-12-01` | `n/a` | `n/a` | NIMA-Related Kinases, NEK9 p | `anyanxin@xiyi.edu.cn` | `ab4e0e8fbe25` |
 | `MEDIUM` | [42982037](https://pubmed.ncbi.nlm.nih.gov/42982037/) — Tumor-to-dendritic cell reprogramming induces immunogenic  | Immunity | `2026-11-04` | `n/a` | `n/a` | n/a | `filipe.pereira@med.lu.se` | `531847b7f404` |
 | `MEDIUM` | [42971806](https://pubmed.ncbi.nlm.nih.gov/42971806/) — Engineered nanobiotechnology for cancer immunotherapy. | Sci Bull (Beijing) | `2026-10-27` | `n/a` | `n/a` | n/a | `yaliu@scut.edu.cn` | `b5b4f0fea044` |
+| `MEDIUM` | [42906542](https://pubmed.ncbi.nlm.nih.gov/42906542/) — In vivo Gene Writing with engineered retrotransposons. | Cell | `2026-10-21` | `n/a` | `n/a` | Retroelements, Receptors, Ch | `ccotta@tesseratx.com` | `d06e8fe00a6e` |
 | `MEDIUM` | [42875481](https://pubmed.ncbi.nlm.nih.gov/42875481/) — Emerging therapies for knee osteoarthritis. | Nat Rev Rheumatol | `2026-10-14` | `n/a` | `n/a` | n/a | `alice.courties@aphp.fr` | `cd00252f2c7a` |
 | `MEDIUM` | [42874987](https://pubmed.ncbi.nlm.nih.gov/42874987/) — MDK+ cancer-associated fibroblasts promote immunotherapy r | Cancer Lett | `2026-10-14` | `n/a` | `n/a` | Immune Checkpoint Inhibitors | `zlwei@fsyyy.com` | `bcdc0aaeee62` |
+| `MEDIUM` | [42838046](https://pubmed.ncbi.nlm.nih.gov/42838046/) — Cancer competition for vitamin B2 creates metabolic checkp | Cell | `2026-10-06` | `n/a` | `n/a` | Riboflavin, Iron | `bian_yingjie@gzlab.ac.cn` | `31ae658de26e` |
 | `MEDIUM` | [42874305](https://pubmed.ncbi.nlm.nih.gov/42874305/) — Optimizing neoadjuvant immunotherapy in rectal cancer. | Eur J Surg Oncol | `2026-10-06` | `n/a` | `n/a` | Immune Checkpoint Inhibitors | `filippo.pietrantonio@istitutot` | `b245f132ef02` |
 | `MEDIUM` | [42811101](https://pubmed.ncbi.nlm.nih.gov/42811101/) — The cellular landscape of druggable RNA-binding proteins. | Nat Rev Drug Discov | `2026-09-29` | `n/a` | `n/a` | RNA-Binding Proteins | `abdelwao@mskcc.org` | `ec1bc2318a94` |
 | `MEDIUM` | [42692153](https://pubmed.ncbi.nlm.nih.gov/42692153/) — Perioperative strategies for the treatment of HCC. | JHEP Rep | `2026-09-03` | `n/a` | `n/a` | Immune Checkpoint Inhibitors | `parissa.tabrizian@mountsinai.o` | `af196e8aca78` |
 | `MEDIUM` | [42498103](https://pubmed.ncbi.nlm.nih.gov/42498103/) — Recent advances in cancer immunotherapy. | Am J Med | `2026-07-24` | `n/a` | `n/a` | Immune Checkpoint Inhibitors | `gabriela.esnaola@yale.edu` | `ece5c0169c34` |
 | `MEDIUM` | [42309896](https://pubmed.ncbi.nlm.nih.gov/42309896/) — Gene therapy for aging and longevity. | Trends Mol Med | `2026-06-18` | `n/a` | `n/a` | n/a | `michael@oldenlabs.com` | `b395c3197639` |
 | `MEDIUM` | [41784325](https://pubmed.ncbi.nlm.nih.gov/41784325/) — Efficacy and safety of allergen-specific immunotherapy for | Ann Med | `2026-03-05` | `n/a` | `n/a` | Allergens | `n/a` | `dded05f9f962` |
-| `MEDIUM` | [41709681](https://pubmed.ncbi.nlm.nih.gov/41709681/) — Efficacy, safety and cost-effectiveness of CAR-T therapy. | Br J Clin Pharmacol | `2026-02-18` | `n/a` | `060124-0-000` | Receptors, Chimeric Antigen | `n/a` | `587d03d45b67` |
 | `LOW` | [43190507](https://pubmed.ncbi.nlm.nih.gov/43190507/) — Adoptive cell therapy in gynecologic malignancies. | Curr Opin Obstet Gynecol | `2026-12-21` | `n/a` | `n/a` | n/a | `n/a` | `f1ad27d9d872` |
 | `LOW` | [42895289](https://pubmed.ncbi.nlm.nih.gov/42895289/) — Novel therapies for glioblastoma. | Curr Opin Neurol | `2026-10-20` | `n/a` | `n/a` | n/a | `n/a` | `bd0f7715d980` |
 | `LOW` | [42755348](https://pubmed.ncbi.nlm.nih.gov/42755348/) — CRISPR therapy for dyslipidemia. | Curr Opin Lipidol | `2026-09-18` | `n/a` | `n/a` | n/a | `n/a` | `ed52ee32dfad` |
