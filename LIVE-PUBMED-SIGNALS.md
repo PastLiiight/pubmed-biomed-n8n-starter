@@ -2,10 +2,10 @@
 
 Automatically refreshed daily at **08:35 UTC** directly from official **NCBI PubMed E-utilities** (`esearch.fcgi` + `efetch.fcgi` XML) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2026-12-29T08:38:09Z`
-- **Matching Upstream Articles (Last 30d)**: `23430`
+- **Last Refreshed (UTC)**: `2026-12-30T08:38:21Z`
+- **Matching Upstream Articles (Last 30d)**: `23958`
 - **Snapshot Coverage**: `30` high-signal articles
-- **High Priority**: `4` | **Linked NCT Trials**: `0` | **Grant-Funded**: `5` | **Corresponding Emails**: `18` | **Drug/Target Tagged**: `21`
+- **High Priority**: `4` | **Linked NCT Trials**: `0` | **Grant-Funded**: `6` | **Corresponding Emails**: `17` | **Drug/Target Tagged**: `21`
 
 > Need custom therapeutic-area queries, scheduled cloud runs, MCP tool calls, or automated Slack/CRM biotech lead routing? Run the hosted Apify Actor: **[https://apify.com/zhengheee/pubmed-biomed-diff](https://apify.com/zhengheee/pubmed-biomed-diff)**
 
@@ -26,7 +26,6 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `MEDIUM` | [42971806](https://pubmed.ncbi.nlm.nih.gov/42971806/) — Engineered nanobiotechnology for cancer immunotherapy. | Sci Bull (Beijing) | `2026-10-27` | `n/a` | `n/a` | n/a | `yaliu@scut.edu.cn` | `b5b4f0fea044` |
 | `MEDIUM` | [42906542](https://pubmed.ncbi.nlm.nih.gov/42906542/) — In vivo Gene Writing with engineered retrotransposons. | Cell | `2026-10-21` | `n/a` | `n/a` | Retroelements, Receptors, Ch | `ccotta@tesseratx.com` | `d06e8fe00a6e` |
 | `MEDIUM` | [42875481](https://pubmed.ncbi.nlm.nih.gov/42875481/) — Emerging therapies for knee osteoarthritis. | Nat Rev Rheumatol | `2026-10-14` | `n/a` | `n/a` | n/a | `alice.courties@aphp.fr` | `cd00252f2c7a` |
-| `MEDIUM` | [42874987](https://pubmed.ncbi.nlm.nih.gov/42874987/) — MDK+ cancer-associated fibroblasts promote immunotherapy r | Cancer Lett | `2026-10-14` | `n/a` | `n/a` | Immune Checkpoint Inhibitors | `zlwei@fsyyy.com` | `bcdc0aaeee62` |
 | `MEDIUM` | [42838046](https://pubmed.ncbi.nlm.nih.gov/42838046/) — Cancer competition for vitamin B2 creates metabolic checkp | Cell | `2026-10-06` | `n/a` | `n/a` | Riboflavin, Iron | `bian_yingjie@gzlab.ac.cn` | `31ae658de26e` |
 | `MEDIUM` | [42874305](https://pubmed.ncbi.nlm.nih.gov/42874305/) — Optimizing neoadjuvant immunotherapy in rectal cancer. | Eur J Surg Oncol | `2026-10-06` | `n/a` | `n/a` | Immune Checkpoint Inhibitors | `filippo.pietrantonio@istitutot` | `b245f132ef02` |
 | `MEDIUM` | [42838832](https://pubmed.ncbi.nlm.nih.gov/42838832/) — Brain Tumor Vaccines: Next Steps. | Hematol Oncol Clin North | `2026-10-06` | `n/a` | `n/a` | Cancer Vaccines, Antigens, N | `eachiocca@mgb.org` | `054cf7a52050` |
@@ -35,6 +34,7 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `MEDIUM` | [42498103](https://pubmed.ncbi.nlm.nih.gov/42498103/) — Recent advances in cancer immunotherapy. | Am J Med | `2026-07-24` | `n/a` | `n/a` | Immune Checkpoint Inhibitors | `gabriela.esnaola@yale.edu` | `ece5c0169c34` |
 | `MEDIUM` | [42309896](https://pubmed.ncbi.nlm.nih.gov/42309896/) — Gene therapy for aging and longevity. | Trends Mol Med | `2026-06-18` | `n/a` | `n/a` | n/a | `michael@oldenlabs.com` | `b395c3197639` |
 | `MEDIUM` | [41784325](https://pubmed.ncbi.nlm.nih.gov/41784325/) — Efficacy and safety of allergen-specific immunotherapy for | Ann Med | `2026-03-05` | `n/a` | `n/a` | Allergens | `n/a` | `dded05f9f962` |
+| `MEDIUM` | [41709681](https://pubmed.ncbi.nlm.nih.gov/41709681/) — Efficacy, safety and cost-effectiveness of CAR-T therapy. | Br J Clin Pharmacol | `2026-02-18` | `n/a` | `060124-0-000` | Receptors, Chimeric Antigen | `n/a` | `587d03d45b67` |
 | `LOW` | [43190507](https://pubmed.ncbi.nlm.nih.gov/43190507/) — Adoptive cell therapy in gynecologic malignancies. | Curr Opin Obstet Gynecol | `2026-12-21` | `n/a` | `n/a` | n/a | `n/a` | `f1ad27d9d872` |
 | `LOW` | [42895289](https://pubmed.ncbi.nlm.nih.gov/42895289/) — Novel therapies for glioblastoma. | Curr Opin Neurol | `2026-10-20` | `n/a` | `n/a` | n/a | `n/a` | `bd0f7715d980` |
 | `LOW` | [42755348](https://pubmed.ncbi.nlm.nih.gov/42755348/) — CRISPR therapy for dyslipidemia. | Curr Opin Lipidol | `2026-09-18` | `n/a` | `n/a` | n/a | `n/a` | `ed52ee32dfad` |
