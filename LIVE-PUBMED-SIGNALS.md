@@ -2,10 +2,10 @@
 
 Automatically refreshed daily at **08:35 UTC** directly from official **NCBI PubMed E-utilities** (`esearch.fcgi` + `efetch.fcgi` XML) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2026-12-30T08:38:21Z`
-- **Matching Upstream Articles (Last 30d)**: `23958`
+- **Last Refreshed (UTC)**: `2026-12-31T08:38:25Z`
+- **Matching Upstream Articles (Last 30d)**: `24385`
 - **Snapshot Coverage**: `30` high-signal articles
-- **High Priority**: `4` | **Linked NCT Trials**: `0` | **Grant-Funded**: `6` | **Corresponding Emails**: `17` | **Drug/Target Tagged**: `21`
+- **High Priority**: `4` | **Linked NCT Trials**: `0` | **Grant-Funded**: `6` | **Corresponding Emails**: `15` | **Drug/Target Tagged**: `21`
 
 > Need custom therapeutic-area queries, scheduled cloud runs, MCP tool calls, or automated Slack/CRM biotech lead routing? Run the hosted Apify Actor: **[https://apify.com/zhengheee/pubmed-biomed-diff](https://apify.com/zhengheee/pubmed-biomed-diff)**
 
@@ -19,16 +19,14 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `HIGH` | [42393377](https://pubmed.ncbi.nlm.nih.gov/42393377/) — A guide to CAR T cell therapies: development, current stat | Nat Rev Immunol | `2026-07-02` | `n/a` | `P50 CA127001,P50 CA281701` | Receptors, Chimeric Antigen, | `padsharma@mdanderson.org` | `724825d1b1cd` |
 | `MEDIUM` | [43241301](https://pubmed.ncbi.nlm.nih.gov/43241301/) — [Preface for Genome Editing special issue]. | Sheng Wu Gong Cheng Xue  | `2026-12-25` | `n/a` | `n/a` | n/a | `fgu@hunnu.edu.cn` | `1603af85af7e` |
 | `MEDIUM` | [43122734](https://pubmed.ncbi.nlm.nih.gov/43122734/) — Gene therapy: foundations and translational applications. | Essays Biochem | `2026-12-02` | `n/a` | `BAS/1/1035-01-01` | n/a | `n/a` | `5c253a35f40a` |
-| `MEDIUM` | [42684258](https://pubmed.ncbi.nlm.nih.gov/42684258/) — COVID-19 Vaccine Effectiveness and Safety for the 2026-202 | JAMA | `2026-12-01` | `n/a` | `n/a` | COVID-19 Vaccines | `n/a` | `3b838ac1a921` |
 | `MEDIUM` | [42684247](https://pubmed.ncbi.nlm.nih.gov/42684247/) — RSV Immunization Effectiveness and Safety for the 2026-202 | JAMA | `2026-12-01` | `n/a` | `n/a` | Respiratory Syncytial Virus  | `n/a` | `9bc4015f4ffe` |
+| `MEDIUM` | [42684258](https://pubmed.ncbi.nlm.nih.gov/42684258/) — COVID-19 Vaccine Effectiveness and Safety for the 2026-202 | JAMA | `2026-12-01` | `n/a` | `n/a` | COVID-19 Vaccines | `n/a` | `3b838ac1a921` |
 | `MEDIUM` | [42350096](https://pubmed.ncbi.nlm.nih.gov/42350096/) — Targeting NEK9 synergises with immunotherapy in hepatocell | Gut | `2026-12-01` | `n/a` | `n/a` | NIMA-Related Kinases, NEK9 p | `anyanxin@xiyi.edu.cn` | `ab4e0e8fbe25` |
 | `MEDIUM` | [42982037](https://pubmed.ncbi.nlm.nih.gov/42982037/) — Tumor-to-dendritic cell reprogramming induces immunogenic  | Immunity | `2026-11-04` | `n/a` | `n/a` | n/a | `filipe.pereira@med.lu.se` | `531847b7f404` |
 | `MEDIUM` | [42971806](https://pubmed.ncbi.nlm.nih.gov/42971806/) — Engineered nanobiotechnology for cancer immunotherapy. | Sci Bull (Beijing) | `2026-10-27` | `n/a` | `n/a` | n/a | `yaliu@scut.edu.cn` | `b5b4f0fea044` |
 | `MEDIUM` | [42906542](https://pubmed.ncbi.nlm.nih.gov/42906542/) — In vivo Gene Writing with engineered retrotransposons. | Cell | `2026-10-21` | `n/a` | `n/a` | Retroelements, Receptors, Ch | `ccotta@tesseratx.com` | `d06e8fe00a6e` |
 | `MEDIUM` | [42875481](https://pubmed.ncbi.nlm.nih.gov/42875481/) — Emerging therapies for knee osteoarthritis. | Nat Rev Rheumatol | `2026-10-14` | `n/a` | `n/a` | n/a | `alice.courties@aphp.fr` | `cd00252f2c7a` |
-| `MEDIUM` | [42838046](https://pubmed.ncbi.nlm.nih.gov/42838046/) — Cancer competition for vitamin B2 creates metabolic checkp | Cell | `2026-10-06` | `n/a` | `n/a` | Riboflavin, Iron | `bian_yingjie@gzlab.ac.cn` | `31ae658de26e` |
 | `MEDIUM` | [42874305](https://pubmed.ncbi.nlm.nih.gov/42874305/) — Optimizing neoadjuvant immunotherapy in rectal cancer. | Eur J Surg Oncol | `2026-10-06` | `n/a` | `n/a` | Immune Checkpoint Inhibitors | `filippo.pietrantonio@istitutot` | `b245f132ef02` |
-| `MEDIUM` | [42838832](https://pubmed.ncbi.nlm.nih.gov/42838832/) — Brain Tumor Vaccines: Next Steps. | Hematol Oncol Clin North | `2026-10-06` | `n/a` | `n/a` | Cancer Vaccines, Antigens, N | `eachiocca@mgb.org` | `054cf7a52050` |
 | `MEDIUM` | [42811101](https://pubmed.ncbi.nlm.nih.gov/42811101/) — The cellular landscape of druggable RNA-binding proteins. | Nat Rev Drug Discov | `2026-09-29` | `n/a` | `n/a` | RNA-Binding Proteins | `abdelwao@mskcc.org` | `ec1bc2318a94` |
 | `MEDIUM` | [42692153](https://pubmed.ncbi.nlm.nih.gov/42692153/) — Perioperative strategies for the treatment of HCC. | JHEP Rep | `2026-09-03` | `n/a` | `n/a` | Immune Checkpoint Inhibitors | `parissa.tabrizian@mountsinai.o` | `af196e8aca78` |
 | `MEDIUM` | [42498103](https://pubmed.ncbi.nlm.nih.gov/42498103/) — Recent advances in cancer immunotherapy. | Am J Med | `2026-07-24` | `n/a` | `n/a` | Immune Checkpoint Inhibitors | `gabriela.esnaola@yale.edu` | `ece5c0169c34` |
@@ -41,8 +39,10 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `LOW` | [42566668](https://pubmed.ncbi.nlm.nih.gov/42566668/) — Safety of allergen immunotherapy: real-world evidence. | Curr Opin Allergy Clin I | `2026-08-05` | `n/a` | `n/a` | Allergens | `n/a` | `2dfe683c98d4` |
 | `LOW` | [42324661](https://pubmed.ncbi.nlm.nih.gov/42324661/) — FDA-approved antisense oligonucleotide therapies for duche | RNA Biol | `2026-06-21` | `n/a` | `n/a` | Oligonucleotides, Antisense, | `n/a` | `347ab7abbfd3` |
 | `LOW` | [42309519](https://pubmed.ncbi.nlm.nih.gov/42309519/) — NK cell-based immunotherapy. | Hum Vaccin Immunother | `2026-06-17` | `n/a` | `n/a` | Receptors, Chimeric Antigen | `n/a` | `5c4b09e7726e` |
+| `LOW` | [41800715](https://pubmed.ncbi.nlm.nih.gov/41800715/) — Immunotherapy impact of macrophage glycosylation on cholan | Hum Vaccin Immunother | `2026-03-09` | `n/a` | `n/a` | Phosphoglycerate Kinase, PGK | `n/a` | `9e16ae07ae14` |
 | `LOW` | [41919975](https://pubmed.ncbi.nlm.nih.gov/41919975/) — Treatment advances for Duchenne muscular dystrophy. | Curr Opin Pediatr | `2026-02-25` | `n/a` | `n/a` | Glucocorticoids, Oligonucleo | `n/a` | `5d0c026dacc5` |
 | `LOW` | [41542910](https://pubmed.ncbi.nlm.nih.gov/41542910/) — The making of multispecific immunoglobulins - a clinical p | MAbs | `2026-01-15` | `n/a` | `n/a` | Antibodies, Bispecific, Immu | `n/a` | `bf3b2004cf78` |
+| `LOW` | [41427517](https://pubmed.ncbi.nlm.nih.gov/41427517/) — Polymersome-based nanomedicine for combined cancer therapy | Drug Deliv | `2025-12-22` | `n/a` | `n/a` | Polymers, Antineoplastic Age | `n/a` | `ea9fe70b9802` |
 
 ## Priority Signal Definitions
 
