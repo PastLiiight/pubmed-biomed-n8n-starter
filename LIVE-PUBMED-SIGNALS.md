@@ -2,10 +2,10 @@
 
 Automatically refreshed daily at **08:35 UTC** directly from official **NCBI PubMed E-utilities** (`esearch.fcgi` + `efetch.fcgi` XML) — zero API keys, zero HTML scraping.
 
-- **Last Refreshed (UTC)**: `2027-01-01T08:38:26Z`
-- **Matching Upstream Articles (Last 30d)**: `16083`
+- **Last Refreshed (UTC)**: `2027-01-02T08:37:42Z`
+- **Matching Upstream Articles (Last 30d)**: `15618`
 - **Snapshot Coverage**: `30` high-signal articles
-- **High Priority**: `0` | **Linked NCT Trials**: `0` | **Grant-Funded**: `2` | **Corresponding Emails**: `13` | **Drug/Target Tagged**: `22`
+- **High Priority**: `0` | **Linked NCT Trials**: `0` | **Grant-Funded**: `1` | **Corresponding Emails**: `13` | **Drug/Target Tagged**: `22`
 
 > Need custom therapeutic-area queries, scheduled cloud runs, MCP tool calls, or automated Slack/CRM biotech lead routing? Run the hosted Apify Actor: **[https://apify.com/zhengheee/pubmed-biomed-diff](https://apify.com/zhengheee/pubmed-biomed-diff)**
 
@@ -17,7 +17,6 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `MEDIUM` | [43241301](https://pubmed.ncbi.nlm.nih.gov/43241301/) — [Preface for Genome Editing special issue]. | Sheng Wu Gong Cheng Xue  | `2026-12-25` | `n/a` | `n/a` | n/a | `fgu@hunnu.edu.cn` | `1603af85af7e` |
 | `MEDIUM` | [43224376](https://pubmed.ncbi.nlm.nih.gov/43224376/) — Emerging frontiers in cancer immunotherapy. | J Biomed Sci | `2026-12-22` | `n/a` | `n/a` | n/a | `yunyen@sacfamerica.org` | `1019e4c08293` |
 | `MEDIUM` | [43199071](https://pubmed.ncbi.nlm.nih.gov/43199071/) — Future applications of radiomics in immuno-oncology drug d | J Immunother Cancer | `2026-12-16` | `n/a` | `n/a` | n/a | `schampiat@mdanderson.org` | `81139743b4ba` |
-| `MEDIUM` | [43122734](https://pubmed.ncbi.nlm.nih.gov/43122734/) — Gene therapy: foundations and translational applications. | Essays Biochem | `2026-12-02` | `n/a` | `BAS/1/1035-01-01` | n/a | `n/a` | `5c253a35f40a` |
 | `MEDIUM` | [43111037](https://pubmed.ncbi.nlm.nih.gov/43111037/) — CRISPR functional screening for natural killer cells. | Int Immunopharmacol | `2026-11-30` | `n/a` | `n/a` | n/a | `tzg@ustc.edu.cn` | `2e0665af8b3b` |
 | `MEDIUM` | [43072068](https://pubmed.ncbi.nlm.nih.gov/43072068/) — Emerging molecular mechanisms of immunotherapy resistance  | Int Immunopharmacol | `2026-11-23` | `n/a` | `n/a` | Immune Checkpoint Inhibitors | `stenoname@163.com` | `ecf4a2f46bd5` |
 | `MEDIUM` | [43050972](https://pubmed.ncbi.nlm.nih.gov/43050972/) — Histone demethylase: A key regulator of the PD-1/PD-L1 sig | Int Immunopharmacol | `2026-11-19` | `n/a` | `n/a` | Histone Demethylases, Progra | `zhaomingxiao@nbu.edu.cn` | `c78cbd16c7d4` |
@@ -30,7 +29,7 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `MEDIUM` | [42498571](https://pubmed.ncbi.nlm.nih.gov/42498571/) — FDG PET/CT in Immuno-Oncology. | PET Clin | `2026-07-24` | `n/a` | `n/a` | Fluorodeoxyglucose F18, Radi | `drbkimc_k@yahoo.co.in` | `669fdb26c655` |
 | `LOW` | [43241773](https://pubmed.ncbi.nlm.nih.gov/43241773/) — Trisomy 21 Dosage Correction. | Mol Genet Genomic Med | `2027-01-01` | `n/a` | `n/a` | XIST non-coding RNA, RNA, Lo | `n/a` | `6badec24132f` |
 | `LOW` | [43171229](https://pubmed.ncbi.nlm.nih.gov/43171229/) — Pre-transplant transfusion strategies in alloimmunized pat | Hematology Am Soc Hemato | `2026-12-11` | `n/a` | `n/a` | Isoantibodies | `n/a` | `b08f1eb2abad` |
-| `LOW` | [43201746](https://pubmed.ncbi.nlm.nih.gov/43201746/) — Contrast enhanced ultrasound and tumor immunity in hepatoc | Front Immunol | `2026-12-02` | `n/a` | `n/a` | Contrast Media | `n/a` | `031ad42dbadb` |
+| `LOW` | [42623679](https://pubmed.ncbi.nlm.nih.gov/42623679/) — Richter transformation: emerging immunologic strategies be | Blood Adv | `2026-12-08` | `n/a` | `n/a` | n/a | `n/a` | `c2210d5461b3` |
 | `LOW` | [42894313](https://pubmed.ncbi.nlm.nih.gov/42894313/) — Glioblastoma immune landscape remodeling following treatme | Oncoimmunology | `2026-10-18` | `n/a` | `n/a` | CD27 Ligand, Receptors, Chim | `n/a` | `635c05056b90` |
 | `LOW` | [42822007](https://pubmed.ncbi.nlm.nih.gov/42822007/) — A novel oncolytic peptide synergizing with immunotherapy. | Oncoimmunology | `2026-10-01` | `n/a` | `n/a` | Peptides, B7-H1 Antigen | `n/a` | `9a30a0816338` |
 | `LOW` | [42343214](https://pubmed.ncbi.nlm.nih.gov/42343214/) — Sequential axitinib and survivin vaccination unlock curati | Oncoimmunology | `2026-06-24` | `n/a` | `n/a` | Axitinib, Survivin | `n/a` | `fa9743553160` |
@@ -42,6 +41,7 @@ Automatically refreshed daily at **08:35 UTC** directly from official **NCBI Pub
 | `LOW` | [41700001](https://pubmed.ncbi.nlm.nih.gov/41700001/) — Trial Watch - bispecific T cell engagers and higher-order  | Oncoimmunology | `2026-02-16` | `n/a` | `n/a` | Antibodies, Bispecific, Anti | `n/a` | `a1671d28af10` |
 | `LOW` | [41632884](https://pubmed.ncbi.nlm.nih.gov/41632884/) — Lipid nanoparticle-delivered ornithine transcarbamylase mR | Hepatology | `2026-02-03` | `n/a` | `n/a` | RNA, Messenger, Ornithine Ca | `n/a` | `06a4e56e4532` |
 | `LOW` | [41634558](https://pubmed.ncbi.nlm.nih.gov/41634558/) — The double face of IL-1β in lung cancer. | Oncoimmunology | `2026-02-03` | `n/a` | `n/a` | Interleukin-1beta, Immune Ch | `n/a` | `0a7ba5c4ea51` |
+| `LOW` | [41496551](https://pubmed.ncbi.nlm.nih.gov/41496551/) — Oncolytic virus OVV-03 enhances CAR-T cell therapy against | Oncoimmunology | `2026-01-06` | `n/a` | `n/a` | Erb-b2 Receptor Tyrosine Kin | `n/a` | `9d52ff3d7a40` |
 | `LOW` | [41427517](https://pubmed.ncbi.nlm.nih.gov/41427517/) — Polymersome-based nanomedicine for combined cancer therapy | Drug Deliv | `2025-12-22` | `n/a` | `n/a` | Polymers, Antineoplastic Age | `n/a` | `ea9fe70b9802` |
 
 ## Priority Signal Definitions
